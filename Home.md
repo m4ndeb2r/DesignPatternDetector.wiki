@@ -1,8 +1,7 @@
 ## Welcome to the DesignPatternDetector wiki!
 
 ### Authors
-Martin de Boer
-Peter Vansweevelt
+Martin de Boer & Peter Vansweevelt
 
 ### Supervisor
 Sylvia Stuurman 
